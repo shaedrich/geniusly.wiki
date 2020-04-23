@@ -22,7 +22,7 @@ Welcome to the geniusly wiki!
 			<td></td>
 		</tr>
 		<tr>
-			<td><a href="../Album">Album</a></td>
+			<td><a href="Album">Album</a></td>
 			<td><code>/albums/:artist/:album</code></td>
 			<td><ul>
 				<li>View Options: Tracklist (native), YouTube videos (extension)</li>
@@ -50,7 +50,7 @@ Welcome to the geniusly wiki!
 			<td>✓</td>
 		</tr>
 		<tr>
-			<td><a href="../Profile">Profile</a></td>
+			<td><a href="Profile">Profile</a></td>
 			<td><code>/:username</code></td>
 			<td style="text-align:center;">-</td>
 			<td></td>
@@ -58,7 +58,7 @@ Welcome to the geniusly wiki!
 			<td></td>
 		</tr>
 		<tr>
-			<td><a href="../Song">Song</a></td>
+			<td><a href="Song">Song</a></td>
 			<td><code>/:artist-:song-lyrics</code></td>
 			<td><ul>
 				<li>Tag "Musicals": Singer for roles in songtext</li>
@@ -68,7 +68,7 @@ Welcome to the geniusly wiki!
 			<td></td>
 		</tr>
 		<tr>
-			<td><a href="../Tag">Tag</a></td>
+			<td><a href="Tag">Tag</a></td>
 			<td><code>/tags/:tag</code></td>
 			<td style="text-align:center;">-</td>
 			<td></td>
