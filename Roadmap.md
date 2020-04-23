@@ -42,4 +42,4 @@ https://fountain.io/syntax
 https://genius.com/Genius-song-headers-in-different-languages-annotated
 
 
-_For more feature ideas see the respective [Genius Ideas](https://genius.com/genius-ideas) forum on genius.com_
+_For more feature ideas see [issues](https://github.com/shaedrich/geniusly/issues) and the respective [Genius Ideas](https://genius.com/genius-ideas) forum on genius.com_
