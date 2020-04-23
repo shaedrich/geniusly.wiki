@@ -22,7 +22,7 @@ Welcome to the geniusly wiki!
 			<td></td>
 		</tr>
 		<tr>
-			<td><a href="Album">Album</a></td>
+			<td><a href="https://github.com/shaedrich/geniusly/wiki/Album">Album</a></td>
 			<td><code>/albums/:artist/:album</code></td>
 			<td><ul>
 				<li>View Options: Tracklist (native), YouTube videos (extension)</li>
@@ -32,7 +32,7 @@ Welcome to the geniusly wiki!
 			<td>✓</td>
 		</tr>
 		<tr>
-			<td rowspan="2" style="vertical-align: top;"><a href="../Artist">Artist</a></td>
+			<td rowspan="2" style="vertical-align: top;"><a href="https://github.com/shaedrich/geniusly/wiki/Artist">Artist</a></td>
 			<td rowspan="2" style="vertical-align: top;"><code>/artists/:artist</code></td>
 			<td><ul>
 				<li>Tab "Featured": Sections for contributions other than "Primary Artist" (e.&nbsp;g. writer, producer, feature, etc.)</li>
@@ -50,7 +50,7 @@ Welcome to the geniusly wiki!
 			<td>✓</td>
 		</tr>
 		<tr>
-			<td><a href="Profile">Profile</a></td>
+			<td><a href="https://github.com/shaedrich/geniusly/wiki/Profile">Profile</a></td>
 			<td><code>/:username</code></td>
 			<td style="text-align:center;">-</td>
 			<td></td>
@@ -58,7 +58,7 @@ Welcome to the geniusly wiki!
 			<td></td>
 		</tr>
 		<tr>
-			<td><a href="Song">Song</a></td>
+			<td><a href="https://github.com/shaedrich/geniusly/wiki/Song">Song</a></td>
 			<td><code>/:artist-:song-lyrics</code></td>
 			<td><ul>
 				<li>Tag "Musicals": Singer for roles in songtext</li>
@@ -68,7 +68,7 @@ Welcome to the geniusly wiki!
 			<td></td>
 		</tr>
 		<tr>
-			<td><a href="Tag">Tag</a></td>
+			<td><a href="https://github.com/shaedrich/geniusly/wiki/Tag">Tag</a></td>
 			<td><code>/tags/:tag</code></td>
 			<td style="text-align:center;">-</td>
 			<td></td>
