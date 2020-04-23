@@ -40,3 +40,6 @@ https://fountain.io/syntax
 
 ## Automatic song headers
 https://genius.com/Genius-song-headers-in-different-languages-annotated
+
+
+_For more feature ideas see the respective [Genius Ideas](https://genius.com/genius-ideas) forum on genius.com_
