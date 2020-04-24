@@ -35,7 +35,7 @@
 **`GET /discussions/:id`**
 
 ### Forum Posts
-**`GET /discussions/382058/forum_posts`
+**`GET /discussions/382058/forum_posts`**
 
 ## Groups
-**`GET /groups`
+**`GET /groups`**
