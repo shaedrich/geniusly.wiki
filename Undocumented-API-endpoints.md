@@ -30,6 +30,12 @@
 **`GET /artists/:id/albums`**
 
 ## Discussions
-**`GET/discussions`**
+**`GET /discussions`**
 
-**`GET/discussions/:id`**
+**`GET /discussions/:id`**
+
+### Forum Posts
+**`GET /discussions/382058/forum_posts`
+
+## Groups
+**`GET /groups`
