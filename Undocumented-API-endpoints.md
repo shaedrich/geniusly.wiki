@@ -79,3 +79,12 @@ _`RequestBody` must be `FormData`_
 |authenticity_token | |
 | forum_post[discussion_id] | |
 | forum_post[body] | |
+
+### Follows
+**`POST https://genius.com/discussions/:id/follows`**\
+**`DELETE https://genius.com/discussions/:id/follows`**
+
+## Groups
+### Follows
+**`POST https://genius.com/groups/:id/follows`**\
+**`DELETE https://genius.com/groups/:id/follows`**
