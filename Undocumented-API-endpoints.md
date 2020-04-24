@@ -67,3 +67,15 @@ _Note: Special permissions needed_
 
 ### Group (Forums)
 **`GET /inboxes/groups_inbox/line_items/`**
+
+# Non api-related
+## Forum Post
+**`POST https://genius.com/forum_posts/:id/`**
+
+_`RequestBody` must be `FormData`_
+| | |
+|-|-|
+| _method | 'put' or 'post' ('get' doesn't work)
+|authenticity_token | |
+| forum_post[discussion_id] | |
+| forum_post[body] | |
