@@ -21,3 +21,6 @@
 ## Artists
 ### Contribution Opportunities (= Earn IQ)
 **`GET /artists/:id/contribution_opportunities`**
+
+### Albums
+**`GET /artists/:id/albums`**
