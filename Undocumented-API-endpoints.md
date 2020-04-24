@@ -12,6 +12,10 @@
 | `client_timestamps.lyrics_updated_at`| Time in ms |
 
 ## Users
+**`GET /users`**
+
+**`GET /users/:id`**
+
 ### Accomplishments
 **`GET /users/:id/accomplishments`**
 
@@ -24,3 +28,8 @@
 
 ### Albums
 **`GET /artists/:id/albums`**
+
+## Discussions
+**`GET/discussions`**
+
+**`GET/discussions/:id`**
