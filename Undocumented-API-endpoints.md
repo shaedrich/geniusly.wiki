@@ -22,6 +22,12 @@
 ### Contribution Opportunities (= Earn IQ)
 **`GET /users/:id/contribution_opportunity_assignments`**
 
+### Followers
+**`GET /users/:id/followers`**
+
+### Followed Users
+**`GET /users/:id/followed_users`**
+
 ## Artists
 ### Contribution Opportunities (= Earn IQ)
 **`GET /artists/:id/contribution_opportunities`**
@@ -29,13 +35,21 @@
 ### Albums
 **`GET /artists/:id/albums`**
 
+### Followers
+**`GET /artists/:id/followers`**
+
 ## Discussions
 **`GET /discussions`**
 
 **`GET /discussions/:id`**
 
 ### Forum Posts
-**`GET /discussions/382058/forum_posts`**
+**`GET /discussions/:id/forum_posts`**
 
 ## Groups
 **`GET /groups`**
+
+**`GET /groups/:id`**
+
+### Followers
+**`GET /groups/:id/followers`**
