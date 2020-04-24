@@ -15,6 +15,9 @@
 ### Accomplishments
 **`GET /users/:id/accomplishments`**
 
+### Contribution Opportunities (= Earn IQ)
+**`GET /users/:id/contribution_opportunity_assignments`**
+
 ## Artists
-### Contribution Opportunities
+### Contribution Opportunities (= Earn IQ)
 **`GET /artists/:id/contribution_opportunities`**
