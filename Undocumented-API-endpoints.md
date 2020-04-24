@@ -60,3 +60,10 @@ _Note: Special permissions needed_
 
 ### Followers
 **`GET /groups/:id/followers`**
+
+## Inboxes
+### Main Activity (= "Me")
+**`GET /inboxes/main_activity_inbox/line_items`**
+
+### Group (Forums)
+**`GET /inboxes/groups_inbox/line_items/`**
