@@ -28,6 +28,10 @@
 ### Followed Users
 **`GET /users/:id/followed_users`**
 
+### Activity Stream Line Items (restricted access)
+**`GET /users/8355896/activity_stream/line_items`**\
+_Note: Special permissions needed_
+
 ## Artists
 ### Contribution Opportunities (= Earn IQ)
 **`GET /artists/:id/contribution_opportunities`**
@@ -37,6 +41,9 @@
 
 ### Followers
 **`GET /artists/:id/followers`**
+
+### Activity Strem Line Items
+**`GET /artists/:id/activity_stream/line_items`**
 
 ## Discussions
 **`GET /discussions`**
