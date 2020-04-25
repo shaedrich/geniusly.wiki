@@ -45,6 +45,12 @@ _Note: Special permissions needed_
 ### Activity Strem Line Items
 **`GET /artists/:id/activity_stream/line_items`**
 
+## Albums
+**`GET /albums/:id`**
+
+### Tracklist
+**`GET /albums/:id/tracks`**
+
 ## Discussions
 **`GET /discussions`**
 
