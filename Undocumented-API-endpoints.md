@@ -78,11 +78,11 @@ _Note: Special permissions needed_
 ## Forum Post
 **`POST https://genius.com/forum_posts/:id/`**
 
-_`RequestBody` must be `FormData`_
+_`RequestBody` must be `multipart/form-data`_
 | | |
 |-|-|
 | _method | 'put' or 'post' ('get' doesn't work)
-|authenticity_token | |
+| authenticity_token | |
 | forum_post[discussion_id] | |
 | forum_post[body] | |
 
