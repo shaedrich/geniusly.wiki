@@ -29,7 +29,7 @@
 **`GET /users/:id/followed_users`**
 
 ### Activity Stream Line Items (restricted access)
-**`GET /users/8355896/activity_stream/line_items`**\
+**`GET /users/:id/activity_stream/line_items`**\
 _Note: Special permissions needed_
 
 ## Artists
