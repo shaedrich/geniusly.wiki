@@ -1,9 +1,5 @@
 Welcome to the geniusly wiki!
 
-# Purpose
-_coming soon_
-
-# Features
 <table>
 	<thead>
 		<tr>
